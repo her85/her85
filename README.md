@@ -1,39 +1,39 @@
 # ¡Hola! Soy Hernán Botto 👋
 
-Soy **Analista Tecnico Funcional** con más de 12 años de experiencia en el sector asegurador, gestión de procesos operativos y transformación digital. Actualmente me desempeño como el nexo estratégico entre clientes externos, áreas de negocio y equipos técnicos, integrando el área funcional.
+Soy **Técnico en Desarrollo Web** especializado en el rubro **Insurtech**, con más de 12 años de experiencia en el sector asegurador, gestión de siniestros, procesos operativos y transformación digital. Construyo soluciones web robustas y escalables combinando el desarrollo full-stack con un profundo conocimiento del negocio de seguros.
 
-Mi enfoque combina una profunda experiencia en el negocio de seguros y siniestros con habilidades técnicas en bases de datos, desarrollo y análisis de datos.
+Mi enfoque une el desarrollo con **PostgreSQL**, **Java** y **React** con una visión integral del dominio asegurador, facilitando la comunicación entre negocio, producto y equipos técnicos para entregar software con impacto real.
 
 ---
 
 ### 🛠️ Habilidades y Conocimientos
 
-**Dominio de Negocio**
-![Análisis Funcional](https://img.shields.io/badge/Análisis_Funcional-6C3483?style=for-the-badge&logoColor=white)
-![Transformación Digital](https://img.shields.io/badge/Transformación_Digital-1D9E75?style=for-the-badge&logoColor=white)
-![Seguros & Siniestros](https://img.shields.io/badge/Seguros-Siniestros-2C3E50?style=for-the-badge&logoColor=white)
-
-**Bases de Datos & Backend & Frontend**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1D9E75?style=for-the-badge&logo=python&logoColor=white)
+**Stack de Desarrollo & Datos**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+**Dominio Insurtech & Negocio**
+![Insurtech](https://img.shields.io/badge/Insurtech-6C3483?style=for-the-badge&logoColor=white)
+![Seguros & Siniestros](https://img.shields.io/badge/Seguros-Siniestros-2C3E50?style=for-the-badge&logo=shield&logoColor=white)
+![Transformación Digital](https://img.shields.io/badge/Transformación_Digital-1D9E75?style=for-the-badge&logoColor=white)
+
 ---
 
-### 💡 Areas de Experiencia
+### 💡 Áreas de Experiencia
 
-- 📋 **Relevamiento funcional** — Traduzco necesidades operativas y de negocio en requerimientos técnicos claros.
-- 🔗 **Integraciones** — Diseño y consumo de APIs entre sistemas para centralizar la información.
-- 📊 **Optimización de procesos** — Automatización de reportes y mejora continua en la gestión de siniestros automotores.
-- 🎓 **Capacitación** — Acompaño a usuarios finales y equipos operativos en la adopción de nuevas herramientas digitales.
+- 💻 **Desarrollo Web Full-Stack (Java + React)** — Construcción de aplicaciones web, interfaces dinámicas y servicios backend orientados a plataformas aseguradoras.
+- 🗄️ **Modelado y Consultas en PostgreSQL** — Diseño relacional, optimización de consultas y gestión de datos operativos y de siniestros.
+- 🔗 **Integraciones y APIs REST** — Conexión entre servicios internos, plataformas externas y sistemas core del sector asegurador.
+- ⚙️ **Digitalización de Procesos Insurtech** — Automatización de flujos, reportes y herramientas digitales para la gestión de siniestros automotores y operaciones.
 
 ---
 
 ### 🎓 Formación Académica
- 
-**Tecnicatura en Tecnologías Web** — Universidad Nacional del Oeste *(2022–2025)*
- 
+
+**Tecnicatura en Tecnologías Web** — Universidad Nacional del Oeste *(2022–2026)*
+
 **Técnico en Prevención Vial y Transporte** — Universidad de Morón *(2012–2014)*
  
 ---
