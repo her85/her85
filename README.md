@@ -2,7 +2,7 @@
 
 Soy **Técnico en Desarrollo Web** especializado en el rubro **Insurtech**, con más de 12 años de experiencia en el sector asegurador, gestión de siniestros, procesos operativos y transformación digital. Construyo soluciones web robustas y escalables combinando el desarrollo full-stack con un profundo conocimiento del negocio de seguros.
 
-Mi enfoque une el desarrollo con **PostgreSQL**, **Java** y **React** con una visión integral del dominio asegurador, facilitando la comunicación entre negocio, producto y equipos técnicos para entregar software con impacto real.
+Mi enfoque une el desarrollo con **PostgreSQL**, **Python** y **React** con una visión integral del dominio asegurador, facilitando la comunicación entre negocio, producto y equipos técnicos para entregar software con impacto real.
 
 ---
 
@@ -10,7 +10,7 @@ Mi enfoque une el desarrollo con **PostgreSQL**, **Java** y **React** con una vi
 
 **Stack de Desarrollo & Datos**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
@@ -23,7 +23,7 @@ Mi enfoque une el desarrollo con **PostgreSQL**, **Java** y **React** con una vi
 
 ### 💡 Áreas de Experiencia
 
-- 💻 **Desarrollo Web Full-Stack (Java + React)** — Construcción de aplicaciones web, interfaces dinámicas y servicios backend orientados a plataformas aseguradoras.
+- 💻 **Desarrollo Web Full-Stack (Python + React)** — Construcción de aplicaciones web, interfaces dinámicas y servicios backend orientados a plataformas aseguradoras.
 - 🗄️ **Modelado y Consultas en PostgreSQL** — Diseño relacional, optimización de consultas y gestión de datos operativos y de siniestros.
 - 🔗 **Integraciones y APIs REST** — Conexión entre servicios internos, plataformas externas y sistemas core del sector asegurador.
 - ⚙️ **Digitalización de Procesos Insurtech** — Automatización de flujos, reportes y herramientas digitales para la gestión de siniestros automotores y operaciones.
