@@ -23,7 +23,7 @@ Mi enfoque une el desarrollo con **PostgreSQL**, **Python** y **React** con una 
 
 ### 💡 Áreas de Experiencia
 
-- 💻 **Desarrollo Web Full-Stack (Python + React)** — Construcción de aplicaciones web, interfaces dinámicas y servicios backend orientados a plataformas aseguradoras.
+- 💻 **Desarrollo Web Full-Stack (Django + React)** — Construcción de aplicaciones web, interfaces dinámicas y servicios backend orientados a plataformas aseguradoras.
 - 🗄️ **Modelado y Consultas en PostgreSQL** — Diseño relacional, optimización de consultas y gestión de datos operativos y de siniestros.
 - 🔗 **Integraciones y APIs REST** — Conexión entre servicios internos, plataformas externas y sistemas core del sector asegurador.
 - ⚙️ **Digitalización de Procesos Insurtech** — Automatización de flujos, reportes y herramientas digitales para la gestión de siniestros automotores y operaciones.
