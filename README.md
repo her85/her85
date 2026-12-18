@@ -1,8 +1,6 @@
 # ¡Hola! Soy Hernán Botto 👋
 
-**Analista Funcional Técnico** especializado en el rubro **Insurtech**, con **más de 12 años de experiencia** en el sector asegurador, gestión de siniestros, procesos operativos y transformación digital, complementado con **Análisis de Datos** y **Desarrollo Web** al servicio del negocio.
-
-Construyo y documento soluciones desde una mirada integral de negocio, procesos, datos y tecnología, priorizando requerimientos claros, trazabilidad, validación funcional y criterios de arquitectura antes de programar.
+**Analista Funcional Técnico** con **+12 años** en el **sector asegurador e Insurtech**, especializado en gestión de siniestros, procesos operativos y transformación digital. Integro **análisis de datos** y **desarrollo web** para bajar requerimientos claros, trazables y validados a soluciones sostenibles.
 
 ---
 
