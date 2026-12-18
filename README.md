@@ -21,7 +21,7 @@ Construyo y documento soluciones desde una mirada integral de negocio, procesos,
 **APIs & Implementación**
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React_&_TS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Dominio Insurtech**
 ![Insurtech](https://img.shields.io/badge/Insurtech-6C3483?style=for-the-badge&logo=shield&logoColor=white)
