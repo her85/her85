@@ -30,7 +30,7 @@
 
 ### 🎓 Formación Académica
 
-- **Tecnicatura en Tecnologías Web** — Universidad Nacional del Oeste *(2022–2026)*
+- **Tecnicatura en Tecnologías Web** — Universidad Nacional del Oeste *(2022–2025)*
 - **Técnico en Prevención Vial y Transporte** — Universidad de Morón *(2012–2014)*
 
 ---
